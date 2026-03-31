@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+results/
+images/*.jpg
+images/*.jpeg
+images/*.png
+images/*.bmp
+images/*.tiff
+images/*.tif
+images/*.webp
+images/*.pdf
+.env
